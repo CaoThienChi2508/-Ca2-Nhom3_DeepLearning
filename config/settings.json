@@ -1,0 +1,30 @@
+{
+    "duong_dan_model": "models/best.pt",
+    "nguong_meu": 50.0,
+    "nguong_thoi_gian": 20.0,
+    "nguong_hien_nhan": 20,
+    "meu_xe_hai_banh": 1.0,
+    "meu_oto": 3.4,
+    "meu_xe_tai": 8.3,
+    "meu_xe_khach": 10.5,
+    "mau_xe_hai_banh": [
+        0,
+        255,
+        0
+    ],
+    "mau_oto": [
+        255,
+        0,
+        0
+    ],
+    "mau_xe_tai": [
+        0,
+        165,
+        255
+    ],
+    "mau_xe_khach": [
+        0,
+        0,
+        255
+    ]
+}
